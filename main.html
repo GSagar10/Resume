@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Sagar Gharge | Linux & Cloud Infrastructure Engineer</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background: linear-gradient(135deg, #1e3c72, #2a5298);
+            margin: 0;
+            padding: 0;
+            color: #333;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 20px auto;
+            background: #fff;
+            border-radius: 12px;
+            box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+            overflow: hidden;
+        }
+
+        header {
+            background: #0f172a;
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+
+        header h1 { margin: 0; font-size: 32px; }
+        header p { margin-top: 5px; color: #cbd5e1; font-size: 16px; }
+
+        .tabs { display: flex; background: #1e293b; }
+        .tabs button {
+            flex: 1; padding: 12px; border: none; background: none;
+            color: #cbd5e1; font-size: 14px; cursor: pointer;
+        }
+        .tabs button:hover, .tabs button.active {
+            background: #0f172a; color: #38bdf8;
+        }
+
+        .content {
+            padding: 20px;
+            display: none;
+            max-height: 80vh;
+            overflow-y: auto;
+        }
+        .content.active { display: block; }
+
+        h2 { color: #0f172a; margin-bottom: 12px; }
+        h3 { color: #1e40af; margin-bottom: 8px; cursor: pointer; }
+
+        .skills-section, .highlights-section { margin-bottom: 20px; }
+        .skill-badge {
+            display: inline-block; background: #e0f2fe;
+            color: #0369a1; padding: 6px 10px; margin: 4px;
+            border-radius: 20px; font-size: 12px;
+        }
+
+        .contact a {
+            display: block; text-decoration: none; color: #0f172a;
+            margin: 10px 0; font-size: 14px;
+        }
+        .contact i { color: #38bdf8; margin-right: 8px; }
+
+        footer {
+            background: #f1f5f9; padding: 12px; text-align: center;
+            font-size: 13px; color: #475569;
+        }
+
+        ul { margin-left: 20px; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <header>
+        <h1>👋 Hi, I'm Sagar Gharge</h1>
+        <p>💼 Linux & Cloud Infrastructure Engineer</p>
+    </header>
+
+    <div class="tabs">
+        <button class="tab-btn active" onclick="openTab('about')"><i class="fa-solid fa-user"></i> About</button>
+        <button class="tab-btn" onclick="openTab('highlights')"><i class="fa-solid fa-star"></i> Highlights</button>
+        <button class="tab-btn" onclick="openTab('skills')"><i class="fa-solid fa-gears"></i> Skills</button>
+        <button class="tab-btn" onclick="openTab('focus')"><i class="fa-solid fa-rocket"></i> Focus</button>
+        <button class="tab-btn" onclick="openTab('contact')"><i class="fa-solid fa-envelope"></i> Contact</button>
+    </div>
+
+    <!-- ABOUT -->
+    <div id="about" class="content active">
+        <h2>🛠 About Me</h2>
+        <p>
+            I am a <b>Linux & Cloud Infrastructure Engineer</b> with <b>6+ years</b> of experience managing
+            RHEL production environments and <b>AWS cloud infrastructure</b>. I specialize in
+            <b>automation, system reliability, and operations</b>, ensuring high availability for enterprise-grade production systems.
+        </p>
+        <p>
+            <b>Expertise:</b>
+        </p>
+        <ul>
+            <li>Linux administration – servers, troubleshooting, and performance optimization</li>
+            <li>Cloud platforms (AWS) – provisioning, monitoring, and scaling infrastructure</li>
+            <li>Automation & scripting – Ansible, Shell scripting</li>
+            <li>Monitoring & reliability – Grafana, CloudWatch, ServiceNow</li>
+        </ul>
+        <p><i class="fa-solid fa-bolt"></i> Fun fact: I debug servers faster than choosing lunch 😄</p>
+    </div>
+
+    <!-- HIGHLIGHTS -->
+    <div id="highlights" class="content">
+        <h2>⭐ Key Achievements & CV Highlights</h2>
+
+        <div class="highlights-section">
+            <h3>💼 Professional Summary</h3>
+            <ul>
+                <li>6+ years supporting RHEL & CentOS production servers with high availability and security.</li>
+                <li>Hands-on AWS cloud experience: EC2, S3, VPC, IAM, RDS, CloudWatch, Lambda, Auto Scaling.</li>
+                <li>Automation with Ansible Tower and Shell scripting to reduce manual efforts.</li>
+                <li>Familiar with DevOps tools: Git, Docker, Terraform, Kubernetes (fundamentals).</li>
+                <li>ITIL experience: incident, change, problem management, SLA adherence.</li>
+            </ul>
+        </div>
+
+        <div class="highlights-section">
+            <h3>🛠 Cloud & DevOps Projects</h3>
+            <ul>
+                <li>Provisioned AWS EC2 infrastructure using Terraform (VPC, Security Groups, IAM roles).</li>
+                <li>Automated Linux configuration and patching with Ansible playbooks.</li>
+                <li>Containerized applications using Docker; deployed with Kubernetes (pods, services).</li>
+                <li>Implemented monitoring & alerting using CloudWatch and Grafana.</li>
+                <li>Used GitHub for version control and collaboration.</li>
+            </ul>
+        </div>
+
+        <div class="highlights-section">
+            <h3>📜 Certifications</h3>
+            <ul>
+                <li>RHCSA – Red Hat Certified System Administrator</li>
+                <li>RHCE – Red Hat Certified Engineer</li>
+                <li>Linux Administration Essentials – Let’s Upgrade</li>
+                <li>Ansible Automation – Udemy</li>
+                <li>Mastering ITIL4 Foundation – Udemy</li>
+            </ul>
+        </div>
+
+        <div class="highlights-section">
+            <h3>🎓 Education</h3>
+            <ul>
+                <li>MCA – Pune University</li>
+                <li>BCA – Shivaji University, Kolhapur</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- SKILLS -->
+    <div id="skills" class="content">
+        <h2>🚀 Technical Skills</h2>
+        <div class="skills-section">
+            <h3><i class="fa-solid fa-desktop"></i> Operating Systems</h3>
+            <span class="skill-badge">RHEL 7 / 8</span>
+            <span class="skill-badge">CentOS 7.9</span>
+            <span class="skill-badge">Unix</span>
+            <span class="skill-badge">Windows 7 / 8 / 10</span>
+        </div>
+        <div class="skills-section">
+            <h3><i class="fa-solid fa-network-wired"></i> Linux Services</h3>
+            <span class="skill-badge">NFS</span>
+            <span class="skill-badge">Samba</span>
+        </div>
+        <div class="skills-section">
+            <h3><i class="fa-solid fa-database"></i> Storage Management</h3>
+            <span class="skill-badge">LVM Creation</span>
+            <span class="skill-badge">Resizing</span>
+            <span class="skill-badge">Optimization</span>
+        </div>
+        <div class="skills-section">
+            <h3><i class="fa-solid fa-code"></i> Scripting & Automation</h3>
+            <span class="skill-badge">Shell Scripting</span>
+            <span class="skill-badge">Ansible</span>
+        </div>
+        <div class="skills-section">
+            <h3><i class="fa-solid fa-server"></i> Server Hardware</h3>
+            <span class="skill-badge">Dell PowerEdge</span>
+            <span class="skill-badge">Cisco UCS</span>
+        </div>
+        <div class="skills-section">
+            <h3><i class="fa-solid fa-chart-line"></i> Monitoring & ITSM</h3>
+            <span class="skill-badge">Grafana</span>
+            <span class="skill-badge">ServiceNow</span>
+            <span class="skill-badge">Jira</span>
+            <span class="skill-badge">ManageEngine</span>
+        </div>
+        <div class="skills-section">
+            <h3><i class="fa-brands fa-aws"></i> Cloud Platform (AWS)</h3>
+            <span class="skill-badge">EC2</span>
+            <span class="skill-badge">S3</span>
+            <span class="skill-badge">VPC</span>
+            <span class="skill-badge">IAM</span>
+            <span class="skill-badge">RDS</span>
+            <span class="skill-badge">CloudWatch</span>
+            <span class="skill-badge">Lambda</span>
+            <span class="skill-badge">Auto Scaling</span>
+        </div>
+        <div class="skills-section">
+            <h3><i class="fa-solid fa-box"></i> DevOps & Cloud Tools</h3>
+            <span class="skill-badge">Git</span>
+            <span class="skill-badge">GitHub</span>
+            <span class="skill-badge">Terraform (Basic)</span>
+            <span class="skill-badge">Docker</span>
+            <span class="skill-badge">Kubernetes (Fundamentals)</span>
+        </div>
+    </div>
+
+    <!-- FOCUS -->
+    <div id="focus" class="content">
+        <h2>📌 Professional Focus & Hands-On Experience</h2>
+        <ul>
+            <li>6+ years of experience supporting large-scale <b>RHEL & CentOS production environments</b></li>
+            <li>Strong hands-on expertise in Linux administration, troubleshooting, performance tuning, and system security</li>
+            <li>Production support experience with a strong focus on uptime, reliability, and issue resolution</li>
+            <li>Experience working in ITIL-driven environments (Incident, Change & Problem Management, SLA adherence)</li>
+            <li>Hands-on experience with AWS cloud operations, DevOps tools, and automation using Ansible & Shell scripting</li>
+        </ul>
+    </div>
+
+    <!-- CONTACT -->
+    <div id="contact" class="content contact">
+        <h2>🔗 Connect With Me</h2>
+
+        <a href="https://www.linkedin.com/in/sagar-gharge-4017347a" target="_blank">
+            <i class="fa-brands fa-linkedin"></i> LinkedIn: Sagar Gharge
+        </a>
+
+        <a href="mailto:sagar.gharge10491@gmail.com">
+            <i class="fa-solid fa-envelope"></i> sagar.gharge10491@gmail.com
+        </a>
+
+        <a href="#">
+            <i class="fa-brands fa-github"></i> GitHub Portfolio
+        </a>
+    </div>
+
+    <footer>
+        💡 Open to collaboration on Linux, AWS, and Cloud Infrastructure Automation
+    </footer>
+
+</div>
+
+<script>
+function openTab(tabId) {
+    let contents = document.querySelectorAll('.content');
+    let buttons = document.querySelectorAll('.tab-btn');
+    contents.forEach(c => c.classList.remove('active'));
+    buttons.forEach(b => b.classList.remove('active'));
+    document.getElementById(tabId).classList.add('active');
+    event.currentTarget.classList.add('active');
+}
+</script>
+
+</body>
+</html>
